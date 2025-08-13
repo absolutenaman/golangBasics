@@ -1,0 +1,1 @@
+{"title":"Interfaces\n","description":"Interfaces sign a contract with the structs having similar method signature\n"}

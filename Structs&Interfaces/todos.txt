@@ -1,0 +1,1 @@
+{"description":"write methods which takes inteerface as parameter and work on it\n"}
