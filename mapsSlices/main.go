@@ -60,16 +60,28 @@ func main() {
 		fmt.Println("key ,values", key, values)
 
 	}
-
-	numbersArr := []int{3, 2, 1, 3}
-	fmt.Println(transformArr1(&numbersArr))
-	transformedFunction := checkArryType(&numbersArr)
-	fmt.Println(transformArr2(&numbersArr, transformedFunction))
-	fmt.Println(transformArr2(&numbersArr, transformedFunction))
 	//Anonymous functions
+	ans := func(val int) int {
+		return val * 4
+	}(2)
+	fmt.Println(ans)
+	numbersArr := []int{3, 2, 1, 3}
+	transformedFunction := checkArryType(numbersArr)
+	fmt.Println(transformArr2(&numbersArr, transformedFunction))
+	fmt.Println(transformArr2(&numbersArr, transformedFunction))
 	transformArr2(&numbersArr, func(val int) int {
 		return val * 4
 	})
 
-	fmt.Println(closure(&numbersArr, 4))
+	numbersArr = []int{2, 2, 1, 3}
+	functionToRun := checkArryType(numbersArr)
+	fmt.Println(transformArray(numbersArr, functionToRun))
+	fmt.Println(transformArray(numbersArr, func(value int) int {
+		return value * 10
+	}))
+	//closure
+	result := counter()
+	result("12", 13, 14)
+	result("13", 234, 234, 2342)
+
 }
